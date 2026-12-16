@@ -51,11 +51,11 @@
   "next_day": {
     "date": "2026-12-17",
     "actual_published": false,
-    "expected_revenue_gbp": 3745.87,
-    "expected_charging_cost_gbp": 3354.42,
+    "expected_revenue_gbp": 2328.5,
+    "expected_charging_cost_gbp": 2035.71,
     "expected_fees_gbp": 0.0,
-    "expected_degradation_gbp": 198.01,
-    "expected_net_gbp": 193.44,
+    "expected_degradation_gbp": 118.01,
+    "expected_net_gbp": 174.78,
     "start_soc_mwh": 4.0,
     "end_soc_mwh": 4.0,
     "realised_net_gbp": null
