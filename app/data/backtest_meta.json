@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-20T12:22:03+00:00",
+  "generated_at_utc": "2026-12-21T15:27:44+00:00",
   "test_start": "2026-08-01",
-  "test_end": "2026-12-19",
+  "test_end": "2026-12-20",
   "history_start": "2021-09-20",
-  "test_days": 141,
+  "test_days": 142,
   "retrain_every_days": 14,
   "battery": {
     "power_mw": 10.0,
