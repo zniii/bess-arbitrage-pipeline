@@ -16,49 +16,49 @@
       "150.0": 48176.21
     },
     "tuned_on_days": 59,
-    "evaluated_days": 148,
+    "evaluated_days": 149,
     "revenue_share_applied": false
   },
   "bridge_gbp": {
-    "perfect_no_costs_daily_reset": 183078.04,
-    "perfect_no_costs_soc_carry": 183940.2,
-    "perfect_after_costs_soc_carry": 158923.2,
-    "achievable_after_costs_soc_carry": 125650.33,
-    "naive_after_costs_soc_carry": 111153.76
+    "perfect_no_costs_daily_reset": 184472.86,
+    "perfect_no_costs_soc_carry": 185338.5,
+    "perfect_after_costs_soc_carry": 160162.32,
+    "achievable_after_costs_soc_carry": 125976.45,
+    "naive_after_costs_soc_carry": 112242.14
   },
   "out_of_sample_gbp": {
-    "days": 89,
-    "perfect_after_costs": 89734.68,
-    "achievable_after_costs": 67812.78,
-    "naive_after_costs": 60153.01
+    "days": 90,
+    "perfect_after_costs": 90973.8,
+    "achievable_after_costs": 68138.9,
+    "naive_after_costs": 61241.39
   },
   "forecast_error_gbp_per_mwh": {
-    "model": 24.14,
-    "naive": 42.95
+    "model": 24.15,
+    "naive": 43.42
   },
   "achievable_breakdown_gbp": {
-    "revenue_gbp": 602974.13,
-    "charging_cost_gbp": 452483.03,
+    "revenue_gbp": 605089.23,
+    "charging_cost_gbp": 454021.23,
     "trading_fees_gbp": 0.0,
-    "degradation_gbp": 24840.77,
-    "net_profit_gbp": 125650.33
+    "degradation_gbp": 25091.55,
+    "net_profit_gbp": 125976.45
   },
   "calibration": {
-    "expected_net_gbp": 179365.15,
-    "realised_net_gbp": 125650.33,
-    "realised_over_expected": 0.701
+    "expected_net_gbp": 180066.72,
+    "realised_net_gbp": 125976.45,
+    "realised_over_expected": 0.7
   },
   "next_day": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "actual_published": false,
-    "expected_revenue_gbp": 1726.49,
-    "expected_charging_cost_gbp": 423.01,
+    "expected_revenue_gbp": 1867.8,
+    "expected_charging_cost_gbp": 784.71,
     "expected_fees_gbp": 0.0,
     "expected_degradation_gbp": 118.01,
-    "expected_net_gbp": 1185.46,
-    "start_soc_mwh": 11.22,
+    "expected_net_gbp": 965.08,
+    "start_soc_mwh": 4.0,
     "end_soc_mwh": 4.0,
     "realised_net_gbp": null
   },
-  "last_actual_day": "2026-12-26"
+  "last_actual_day": "2026-12-27"
 }
